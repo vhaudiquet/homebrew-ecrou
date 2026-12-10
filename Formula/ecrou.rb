@@ -5,8 +5,8 @@
 class Ecrou < Formula
   desc "a small microVM runtime based on libkrun"
   homepage "https://github.com/vhaudiquet/ecrou"
-  url "https://github.com/vhaudiquet/ecrou/releases/download/v0.3.0/ecrou-v0.3.0-darwin-arm64.tar.gz"
-  sha256 "5e9b6f71d2256ba56d9c128d1c39d3129cb1d70caa2c56729b4aca803f3db308"
+  url "https://github.com/vhaudiquet/ecrou/releases/download/v0.3.1/ecrou-v0.3.1-darwin-arm64.tar.gz"
+  sha256 "3f0288c633f5292d48c8c3335e004b0fbc3d983604fa71bf46a90324222f4617"
   license "MIT"
 
   # libkrun's Hypervisor.framework backend is arm64-only upstream.
